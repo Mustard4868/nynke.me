@@ -2,7 +2,7 @@ window.addEventListener("DOMContentLoaded", () => {
   const input = document.querySelector(".input-area");
 
   // Focus the editable span
-  input.focus();
+  input.focus({ preventScroll: true });
 
   // Handle Enter key
   input.addEventListener("keydown", (e) => {
@@ -12,6 +12,7 @@ window.addEventListener("DOMContentLoaded", () => {
       input.textContent = ""; // clear for next command
     }
   });
+
 });
 
 class AppNavigation extends HTMLElement {
