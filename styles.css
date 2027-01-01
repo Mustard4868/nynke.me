@@ -8,6 +8,12 @@
     src: url("fonts/JetBrainsMono-Regular.woff2");
 }
 
+@media screen and (max-width: 768px) {
+    p {
+        text-align: justify;
+    }
+}
+
 html,
 body {
     margin: 0;
@@ -47,9 +53,21 @@ a {
 .custom-pattern {
     background-color: #11111b;
     opacity: 1;
-    background-image:  radial-gradient(#1e1e2e 17%, #11111b 18% 35%, transparent 36.5%), radial-gradient(#1e1e2e 17%, #11111b 18% 35%, transparent 36.5%), radial-gradient(#11111b 34%, #1e1e2e 36% 68%, transparent 70%), repeating-linear-gradient(45deg, #1e1e2e -12.5% 12.5%, #11111b 0 37.5%);
-    background-position: -50px -50px, 50px 50px, 0 0, 0 0;
-    background-size: 200px 200px, 200px 200px, 100px 100px, 200px 200px;
+    background-image:
+        radial-gradient(#1e1e2e 17%, #11111b 18% 35%, transparent 36.5%),
+        radial-gradient(#1e1e2e 17%, #11111b 18% 35%, transparent 36.5%),
+        radial-gradient(#11111b 34%, #1e1e2e 36% 68%, transparent 70%),
+        repeating-linear-gradient(45deg, #1e1e2e -12.5% 12.5%, #11111b 0 37.5%);
+    background-position:
+        -50px -50px,
+        50px 50px,
+        0 0,
+        0 0;
+    background-size:
+        200px 200px,
+        200px 200px,
+        100px 100px,
+        200px 200px;
 }
 
 .container {
